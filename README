@@ -1,8 +1,38 @@
 Desktop Note taker 
-URL
+URL: https://youtu.be/5FwtB0Zjhxg
 A desktop note taking app that saves your notes in an accessible application
 
 To use the app simply run it. It has the option of dark mode if you'd like. You have two ways of creating a new note. You may create a new note from either the new note button on the top right or the option to create your first note on the left. From there you give the note a title and then proceed on to fill the note with whatever text you would like. There is not cap on the length. Once you are done go ahead and click the button "save note" to save, or cancel if you do not want to keep this note and you repeat this process by creating new notes as many times as you'd like.Once you have saved your note it appears on the main screen for you to see the title and a snippet of your note. You also have to option to delete or edit any of your notes at any time. Your notes stay saved in your local drive, so that they remain there every time you open the app.
+
+## 📦 Installation & Setup
+
+### Prerequisites
+Before you begin, ensure you have the following installed on your system:
+- **Node.js** (v16 or higher) - [Download here](https://nodejs.org/)
+- **npm** (comes bundled with Node.js)
+- **Git** (for cloning) - [Download here](https://git-scm.com/)
+
+---
+
+## 🚀 Quick Start
+
+### Option 1: Clone & Run (Recommended)
+```bash
+# 1. Clone the repository
+git clone https://github.com/YOUR_USERNAME/new-electron-app.git
+
+# 2. Navigate to project directory
+cd new-electron-app
+
+# 3. Install dependencies
+npm install
+
+# 4. Build the application
+npm run build
+
+# 5. Run the application
+# Look for the .exe file in the 'dist' folder and double-click it
+
 
 THE PROCESS
 
