@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+out/
+release/
+
+# Runtime data
+*.log
+npm-debug.log*
+
+# Environment variables
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# Electron specific
+.electron-builder/
+app/
+www/
+
+# Compiled files
+*.exe
+*.dmg
+*.AppImage
+*.deb
+*.rpm
